@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saurabh Kumar - Portfolio</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Google Font: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* Base font */
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        /* Custom scrollbar for a more modern feel (adjusted for light theme) */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f3f4f6; /* gray-100 */
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #a1a1aa; /* zinc-400 */
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #71717a; /* zinc-600 */
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-50 w-full bg-white/80 backdrop-blur-md border-b border-gray-200/50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                
+                <!-- Logo/Name -->
+                <a href="#home" class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-extrabold text-gray-900">Saurabh Kumar</span>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium transition-colors">About</a>
+                    <a href="#projects" class="text-gray-700 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium transition-colors">Projects</a>
+                    <a href="#contact" class="text-gray-700 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium transition-colors">Contact</a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <div class="sm:hidden flex items-center">
+                    <button id="mobile-menu-button" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-500 hover:text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-gray-400" aria-controls="mobile-menu" aria-expanded="false">
+                        <span class="sr-only">Open main menu</span>
+                        
+                        <!-- Menu open icon -->
+                        <svg id="menu-icon-closed" class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                        
+                        <!-- Menu close icon -->
+                        <svg id="menu-icon-open" class="hidden h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile Menu, hidden by default -->
+        <div class="hidden sm:hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="text-gray-700 hover:bg-gray-100 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="#about" class="text-gray-700 hover:bg-gray-100 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium">About</a>
+                <a href="#projects" class="text-gray-700 hover:bg-gray-100 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium">Projects</a>
+                <a href="#contact" class="text-gray-700 hover:bg-gray-100 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="relative min-h-screen flex items-center overflow-hidden">
+            
+            <!-- Background decorative shapes -->
+            <div class="absolute -top-1/4 -left-1/4 w-1/2 h-1/2 bg-gray-300/10 rounded-full filter blur-3xl opacity-50 animate-pulse"></div>
+            <div class="absolute -bottom-1/4 -right-1/4 w-1/2 h-1/2 bg-gray-400/10 rounded-full filter blur-3xl opacity-50 animate-pulse" style="animation-delay: 2s;"></div>
+            
+            <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    
+                    <!-- Hero Text -->
+                    <div class="text-center md:text-left">
+                        <span class="text-gray-600 font-semibold">Hi there, I'm</span>
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 mt-3 mb-6">
+                            Saurabh Kumar
+                        </h1>
+                        <p class="text-xl sm:text-2xl text-gray-700 mb-8 leading-relaxed">
+                            A passionate <span class="text-gray-900 font-bold">Artificial and Machine Learning Developer</span> exploring the applications of AI and Data Science in different domains.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                            <a href="#projects" class="inline-block bg-gray-900 hover:bg-gray-700 text-white font-semibold py-3 px-8 rounded-lg shadow-lg transition-all duration-300 transform hover:scale-105">
+                                View My Work
+                            </a>
+                            <a href="#contact" class="inline-block bg-gray-200 hover:bg-gray-300 text-gray-800 font-semibold py-3 px-8 rounded-lg shadow-lg transition-all duration-300 transform hover:scale-105">
+                                Get In Touch
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Hero Image -->
+                    <div class="flex justify-center">
+                        <img 
+                            src="https://lh3.googleusercontent.com/d/1NpSNyHpQdNclbHpleE9alsKfjiLN0Ean" 
+                            alt="A professional photo of Saurabh Kumar" 
+                            class="w-80 h-80 sm:w-96 sm:h-96 lg:w-[500px] lg:h-[500px] rounded-full object-cover shadow-2xl border-4 border-gray-300/50"
+                            onerror="this.src='https://placehold.co/500x500/f3f4f6/374151?text=Your+Photo'; this.onerror=null;"
+                        >
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-24 bg-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-extrabold text-gray-900">About Me</h2>
+                    <p class="mt-4 text-lg text-gray-700">A little bit about my background and skills.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-5 gap-12 items-center">
+                    
+                    <!-- About Text -->
+                    <div class="lg:col-span-5">
+                        <h3 class="text-3xl font-bold text-gray-900 mb-6">Who I Am</h3>
+                        <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+                            I'm a Data Scientist passionate about leveraging technology to make a meaningful difference in the world. My project experience has focused on using data processing, analytics, and machine learning (with SQL, Python, and Tableau) to uncover insights that can drive real social impact.
+                        </p>
+                        <p class="text-gray-700 text-lg mb-8 leading-relaxed">
+                            To enhance my strategic and technical proficiency, I've also earned multiple certifications from 365 Data Science in Data Analytics and Cloud Computing. I am always looking for opportunities to connect with professionals who share this vision.
+                        </p>
+                        <div class="text-center mt-8 mb-8"> 
+                            <!-- Chat Button -->
+                            <a href="https://huggingface.co/spaces/Saurabh9901/Professionaly_you" target="_blank" rel="noopener noreferrer" class="inline-block bg-gray-900 hover:bg-gray-700 text-white font-semibold py-3 px-8 rounded-lg shadow-lg transition-all duration-300 transform hover:scale-105">
+                                Chat with me
+                            </a>
+                        </div>
+                        
+                        <h4 class="text-2xl font-bold text-gray-900 mb-4">My Skills</h4>
+                        <div class="flex flex-wrap gap-3">
+                            
+                            <span class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full font-medium">PyTorch</span>
+                            <span class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full font-medium">Tensorflow</span>
+                            <span class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full font-medium">Python</span>
+                            <span class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full font-medium">Machine Learning</span>
+                            <span class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full font-medium">OpenCV</span>
+                            <span class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full font-medium">Django</span>
+                            <span class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full font-medium">ReactJS</span>
+                            <span class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full font-medium">Google Cloud</span>
+                            <span class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full font-medium">AWS</span>
+                            <span class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full font-medium">HuggingFace Transformers</span>
+                            <span class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full font-medium">Langchain</span>
+                            <span class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full font-medium">Docker</span>
+                            <span class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full font-medium">Git</span>
+                            <span class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full font-medium">GAN</span>
+                            <span class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full font-medium">SQL and Tableau</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-extrabold text-gray-900">My Projects</h2>
+                    <p class="mt-4 text-lg text-gray-700">Here's some of the work I'm proud of.</p>
+                </div>
+                
+                <!-- Project Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Project 1 -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-xl flex flex-col transition-all duration-300 hover:transform hover:-translate-y-2 hover:shadow-gray-300/50 border border-gray-100">
+                        <img 
+                            src="https://lh3.googleusercontent.com/d/1LsqWqC3969pjoSYdZruPOi1HS_5Jvv8-" 
+                            alt="Screenshot of ComicCrafterAI" 
+                            class="w-full h-48 object-cover"
+                            onerror="this.src='https://placehold.co/600x400/f3f4f6/374151?text=Project+1'; this.onerror=null;"
+                        >
+                        <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-3">ComicCrafterAI</h3>
+                            <p class="text-gray-700 mb-4 flex-grow">ComicCrafterAI is an AI-powered tool that generates comic book-style short stories based on user prompts. The story follows a structured format: Introduction, Storyline, Climax, and Moral of the Story.</p>
+                            <div class="mb-4">
+                                <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-800 mr-2 mb-2">Python</span>
+                                <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-800 mr-2 mb-2">Stable Diffusion</span>
+                                <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-800 mr-2 mb-2">LM Studio</span>
+                                <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-800 mr-2 mb-2">Gradio</span>
+                                <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-800 mr-2 mb-2">ComfyUI</span>
+                            </div>
+                            <div class="mt-auto flex justify-start space-x-4">
+                                <a href="https://github.com/saurabhkumar9901/ComicCrafterAI" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-gray-900 font-medium inline-flex items-center transition-colors">
+                                    <i data-lucide="github" class="w-5 h-5 mr-2"></i> GitHub
+                                </a>
+                                <a href="https://drive.google.com/file/d/10sXqtuRIOgqaq1R5SjVFH-bGZL-lhYVN/view" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-gray-900 font-medium inline-flex items-center transition-colors">
+                                    <i data-lucide="external-link" class="w-5 h-5 mr-2"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-xl flex flex-col transition-all duration-300 hover:transform hover:-translate-y-2 hover:shadow-gray-300/50 border border-gray-100">
+                        <img 
+                            src="https://lh3.googleusercontent.com/d/1wjUlJG3G1a6E1d7MJcyTBEQwWNUfHMjt" 
+                            alt="Screenshot of Conversational AI Assistant" 
+                            class="w-full h-48 object-cover"
+                            onerror="this.src='https://placehold.co/600x400/f3f4f6/374151?text=Project+2'; this.onerror=null;"
+                        >
+                        <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-3">Conversational AI Assistant</h3>
+                            <p class="text-gray-700 mb-4 flex-grow">This project is a Conversational AI Assistant built entirely on Google's ecosystem of APIs, delivering a seamless voice-based user experience. It combines natural speech recognition, intelligent language understanding, and voice response — all accessible via an intuitive Gradio interface.</p>
+                            <div class="mb-4">
+                                <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-800 mr-2 mb-2">Google Speech-to-Text API</span>
+                                <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-800 mr-2 mb-2">Google Gemini 2.5 Flash</span>
+                                <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-800 mr-2 mb-2">Google Text-to-Speech (GenAI SDK)</span>
+                                <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-800 mr-2 mb-2">Google Calendar API Integration</span>
+                                <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-800 mr-2 mb-2">Gradio</span>
+                            </div>
+                            <div class="mt-auto flex justify-start space-x-4">
+                                <a href="https://github.com/saurabhkumar9901/GeminiConversationalAI" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-gray-900 font-medium inline-flex items-center transition-colors">
+                                    <i data-lucide="github" class="w-5 h-5 mr-2"></i> GitHub
+                                </a>
+                                <a href="https://www.youtube.com/watch?v=53fxm90F9Gc" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-gray-900 font-medium inline-flex items-center transition-colors">
+                                    <i data-lucide="external-link" class="w-5 h-5 mr-2"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-xl flex flex-col transition-all duration-300 hover:transform hover:-translate-y-2 hover:shadow-gray-300/50 border border-gray-100">
+                        <img 
+                            src="https://lh3.googleusercontent.com/d/1hpoOh-jYfAj1DChaMvePcIVBvHJUC25c" 
+                            alt="Screenshot of Local AI Assistant" 
+                            class="w-full h-48 object-cover"
+                            onerror="this.src='https://placehold.co/600x400/f3f4f6/374151?text=Project+3'; this.onerror=null;"
+                        >
+                        <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-3">Local AI Assistant with Context-Aware Summarization and Snippet Highlighting</h3>
+                            <p class="text-gray-700 mb-4 flex-grow">A lightweight, locally-hosted GenAI assistant built to run under 4GB VRAM, powered by LLaMA 3.2 1B Instruct, Chroma, and Nomic Text Embeddings. Supports intelligent document understanding, contextual memory, auto-summarization, and snippet highlighting — all without sending your data to the cloud.</p>
+                            <div class="mb-4">
+                                <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-800 mr-2 mb-2">Langchain</span>
+                                <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-800 mr-2 mb-2">ChromaDB</span>
+                                <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-800 mr-2 mb-2">Gradio</span>
+                                <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-800 mr-2 mb-2">LM Studio</span>
+                            </div>
+                            <div class="mt-auto flex justify-start space-x-4">
+                                <a href="https://github.com/saurabhkumar9901/Local-AI-Assistant" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-gray-900 font-medium inline-flex items-center transition-colors">
+                                    <i data-lucide="github" class="w-5 h-5 mr-2"></i> GitHub
+                                </a>
+                                <a href="https://www.youtube.com/watch?v=w4jVvcEBtjU" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-gray-900 font-medium inline-flex items-center transition-colors">
+                                    <i data-lucide="external-link" class="w-5 h-5 mr-2"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 4 -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-xl flex flex-col transition-all duration-300 hover:transform hover:-translate-y-2 hover:shadow-gray-300/50 border border-gray-100">
+                        <img 
+                            src="https://lh3.googleusercontent.com/d/1Kax6wGgP_Qdm_O7cVbuwTrIiebN9inBs" 
+                            alt="Screenshot of BriqLabs (Internship)" 
+                            class="w-full h-48 object-cover"
+                            onerror="this.src='https://placehold.co/600x400/f3f4f6/374151?text=Project+4'; this.onerror=null;"
+                        >
+                        <div class="p-6 flex flex-col flex-grow">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-3">BriqLabs (Internship)</h3>
+                            <p class="text-gray-700 mb-4 flex-grow">Transform customer interactions, boost efficiency, and propel growth through the power of generative AI technology.</p>
+                            <div class="mb-4">
+                                <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-800 mr-2 mb-2">Weavite</span>
+                                <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-800 mr-2 mb-2">Ragas</span>
+                                <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-800 mr-2 mb-2">AWS</span>
+                                <span class="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-800 mr-2 mb-2">OpenAI API</span>
+                            </div>
+                            <div class="mt-auto flex justify-start space-x-4">
+                                <a href="https://www.briqlabs.com/" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-gray-900 font-medium inline-flex items-center transition-colors">
+                                    <i data-lucide="external-link" class="w-5 h-5 mr-2"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <!-- View More Projects Button -->
+                <div class="text-center mt-16">
+                    <a href="https://github.com/saurabhkumar9901?tab=repositories" target="_blank" rel="noopener noreferrer" class="inline-block bg-gray-900 hover:bg-gray-700 text-white font-semibold py-3 px-8 rounded-lg shadow-lg transition-all duration-300 transform hover:scale-105">
+                        View More Projects
+                    </a>
+                </div>
+                
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 bg-gray-100">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-extrabold text-gray-900">Get In Touch</h2>
+                    <p class="mt-4 text-lg text-gray-700">I'm always open to discussing new projects, creative ideas, or opportunities.</p>
+                </div>
+                
+                <div class="bg-white rounded-xl shadow-xl p-8 md:p-12 border border-gray-100">
+                    
+                    <!-- Contact Form -->
+                    <!-- 
+                      STEP 1: 
+                      Replace "YOUR_UNIQUE_ID" with the actual ID you get from Formspree. 
+                    -->
+                    <form id="contact-form" action="https://formspree.io/f/mpwygvjj" method="POST">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Your Name</label>
+                                <input type="text" name="name" id="name" required class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-gray-400" placeholder="John Doe">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Your Email</label>
+                                <input type="email" name="email" id="email" required class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-gray-400" placeholder="john@example.com">
+                            </div>
+                        </div>
+                        <div class="mt-6">
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea name="message" id="message" rows="5" required class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-gray-400" placeholder="Hi Saurabh Kumar, I'd like to talk about..."></textarea>
+                        </div>
+                        <div class="mt-8 text-center">
+                            <button type="submit" class="inline-block bg-gray-900 hover:bg-gray-700 text-white font-semibold py-3 px-10 rounded-lg shadow-lg transition-all duration-300 transform hover:scale-105">
+                                Send Message
+                            </button>
+                        </div>
+                        
+                        
+                        <!-- Re-add the form message placeholder -->
+                        <p id="form-message" class="text-center mt-6 hidden"></p>
+                    </form>
+                </div>
+
+                <!-- Social Links -->
+                <div class="text-center mt-12">
+                    <p class="text-lg text-gray-700 mb-6">Or find me on:</p>
+                    <div class="flex justify-center space-x-6">
+                        <a href="https://github.com/saurabhkumar9901" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-gray-800 transition-colors">
+                            <i data-lucide="github" class="w-8 h-8"></i>
+                            <span class="sr-only">GitHub</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/saurabh-kumar-11june/" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-gray-800 transition-colors">
+                            <i data-lucide="linkedin" class="w-8 h-8"></i>
+                            <span class="sr-only">LinkedIn</span>
+                        </a>
+                        <a href="https://x.com/auspico4" target="_blank" rel="noopener noreferrer" class="text-gray-500 hover:text-gray-800 transition-colors">
+                            <i data-lucide="twitter" class="w-8 h-8"></i>
+                            <span class="sr-only">Twitter</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-white/80 border-t border-gray-200/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center">
+            <p class="text-gray-600">&copy; <span id="current-year"></span> Saurabh Kumar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scroll-to-top" class="fixed bottom-6 right-6 bg-gray-900 hover:bg-gray-700 text-white p-3 rounded-full shadow-lg transition-all duration-300 opacity-0 transform translate-y-4" title="Scroll to top">
+        <i data-lucide="arrow-up" class="w-6 h-6"></i>
+    </button>
+
+
+    <!-- JavaScript -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // --- Lucide Icons ---
+            // This function finds all elements with `data-lucide` and replaces them with SVG icons
+            lucide.createIcons();
+
+            // --- Mobile Menu Toggle ---
+            const menuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIconClosed = document.getElementById('menu-icon-closed');
+            const menuIconOpen = document.getElementById('menu-icon-open');
+
+            menuButton.addEventListener('click', () => {
+                const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
+                menuButton.setAttribute('aria-expanded', !isExpanded);
+                mobileMenu.classList.toggle('hidden');
+                menuIconClosed.classList.toggle('hidden');
+                menuIconOpen.classList.toggle('hidden');
+            });
+            
+            // Close mobile menu when a link is clicked
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    menuButton.setAttribute('aria-expanded', 'false');
+                    mobileMenu.classList.add('hidden');
+                    menuIconClosed.classList.remove('hidden');
+                    menuIconOpen.classList.add('hidden');
+                });
+            });
+
+            // --- Footer: Set Current Year ---
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+            
+            // --- Scroll to Top Button ---
+            const scrollToTopButton = document.getElementById('scroll-to-top');
+            
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 300) {
+                    scrollToTopButton.classList.remove('opacity-0', 'translate-y-4');
+                } else {
+                    scrollToTopButton.classList.add('opacity-0', 'translate-y-4');
+                }
+            });
+            
+            scrollToTopButton.addEventListener('click', () => {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+            
+            // --- Contact Form (Mock) ---
+            // This entire block will be removed, as Formspree now handles the submission.
+            /*
+            const contactForm = document.getElementById('contact-form');
+            const formMessage = document.getElementById('form-message');
+            
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                
+                // Show a success message
+                formMessage.textContent = 'Thank you for your message! I\'ll get back to you soon.';
+                formMessage.classList.remove('hidden', 'text-red-400');
+                formMessage.classList.add('text-green-600'); 
+                
+                // Clear the form
+                contactForm.reset();
+                
+                // Hide the message after 5 seconds
+                setTimeout(() => {
+                    formMessage.classList.add('hidden');
+                }, 5000);
+            });
+            */
+
+            // --- Real Formspree AJAX Submission ---
+            const contactForm = document.getElementById('contact-form');
+            const formMessage = document.getElementById('form-message');
+
+            contactForm.addEventListener('submit', async (e) => {
+                e.preventDefault(); // Prevent the default page reload
+                
+                const data = new FormData(contactForm);
+                
+                try {
+                    const response = await fetch(contactForm.action, {
+                        method: 'POST',
+                        body: data,
+                        headers: {
+                            'Accept': 'application/json'
+                        }
+                    });
+
+                    if (response.ok) {
+                        // Show a success message
+                        formMessage.textContent = 'Thank you for your message! I\'ll get back to you soon.';
+                        formMessage.classList.remove('hidden', 'text-red-500');
+                        formMessage.classList.add('text-green-600'); 
+                        
+                        // Clear the form
+                        contactForm.reset();
+                        
+                        // Hide the message after 5 seconds
+                        setTimeout(() => {
+                            formMessage.classList.add('hidden');
+                        }, 5000);
+                    } else {
+                        // Handle server errors
+                        formMessage.textContent = 'Oops! Something went wrong. Please try again.';
+                        formMessage.classList.remove('hidden', 'text-green-600');
+                        formMessage.classList.add('text-red-500'); // Use a red color for errors
+                    }
+                } catch (error) {
+                    // Handle network errors
+                    formMessage.textContent = 'Oops! Something went wrong. Please check your connection.';
+                    formMessage.classList.remove('hidden', 'text-green-600');
+                    formMessage.classList.add('text-red-500');
+                }
+            });
+
+        });
+    </script>
+
+</body>
+</html>
